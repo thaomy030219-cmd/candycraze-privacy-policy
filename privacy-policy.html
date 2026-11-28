@@ -3,98 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HU-Tester | Chính sách quyền riêng tư · Privacy Policy</title>
-  <meta name="description" content="Chính sách quyền riêng tư và hướng dẫn xóa tài khoản HU-Tester bằng tiếng Việt và tiếng Anh. HU-Tester privacy policy and account deletion instructions.">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Chính sách quyền riêng tư / Privacy Policy — QS-Pipe Development, AI STORE APP. Tiếng Việt &amp; English.">
+  <title>Privacy Policy / Chính sách quyền riêng tư — QS-Pipe Development</title>
   <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font: 1rem/1.65 system-ui, sans-serif;
-      color: CanvasText;
-      background: Canvas;
+    :root { color-scheme: light; --ink: #183249; --muted: #526777; --accent: #11665c; --line: #dce5ea; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    body { margin: 0; background: #f3f6f8; color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.75; }
+    a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { color: #084b44; }
+    a:focus-visible { outline: 3px solid #197f73; outline-offset: 5px; border-radius: 2px; }
+    .skip { position: absolute; left: 1rem; top: -8rem; padding: .6rem 1rem; background: white; z-index: 2; }
+    .skip:focus { top: 1rem; }
+    .wrap { max-width: 1160px; margin: auto; padding: 0 32px; }
+    header { padding: 54px 0 40px; background: #143955; color: white; }
+    .brand { display: flex; align-items: center; gap: 13px; margin-bottom: 30px; }
+    .mark { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid #8daabc; border-radius: 12px; font-size: 18px; font-weight: 750; letter-spacing: -.05em; }
+    .product { display: block; font-weight: 700; letter-spacing: .01em; }
+    .publisher { display: block; font-size: 12px; letter-spacing: .14em; color: #c0d4e0; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 4vw, 2.65rem); line-height: 1.25; letter-spacing: -.025em; }
+    .subtitle { margin: 0; font-size: 1.15rem; color: #d2e2ec; }
+    .date { display: block; margin-top: 20px; font-size: .9rem; color: #c0d4e0; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    nav a { padding: 6px 16px; border: 1px solid #7492a7; border-radius: 30px; color: white; font-size: .9rem; text-decoration: none; }
+    nav a:hover { background: #254c68; color: white; }
+    nav a:focus-visible { outline-color: white; }
+    main { padding-top: 32px; padding-bottom: 32px; }
+    .languages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+    article { padding: 32px; background: white; border: 1px solid var(--line); border-radius: 16px; }
+    .language { margin: 0 0 7px; color: var(--accent); font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { margin: 0 0 25px; padding-bottom: 23px; border-bottom: 1px solid var(--line); font-size: 1.55rem; line-height: 1.35; letter-spacing: -.02em; }
+    h3 { margin: 25px 0 8px; font-size: 1rem; line-height: 1.5; }
+    p { margin: 0 0 14px; }
+    article p { color: #354f61; }
+    article p:last-child { margin-bottom: 0; }
+    footer { padding: 0 0 32px; color: var(--muted); font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+    @media (max-width: 900px) { .languages { grid-template-columns: 1fr; } }
+    @media (max-width: 540px) { .wrap { padding: 0 18px; } header { padding: 32px 0; } article { padding: 24px; border-radius: 12px; } main { padding-top: 20px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body { background: white; font-size: 10pt; }
+      header { background: white; color: black; padding: 0 0 20px; }
+      .publisher, .subtitle, .date { color: #333; }
+      .wrap { max-width: none; padding: 0; }
+      .mark, nav, .skip { display: none; }
+      .languages { display: block; }
+      article { padding: 0; border: 0; border-radius: 0; }
+      article + article { break-before: page; }
+      h3 { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+      footer { padding-top: 20px; }
     }
-    main { max-width: 48rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 2.5rem) 3rem; }
-    nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
-    h1, h2, h3 { line-height: 1.25; }
-    h1 { margin-bottom: .5rem; font-size: clamp(1.75rem, 5vw, 2.5rem); }
-    h2 { margin-top: 3rem; padding-bottom: .5rem; border-bottom: 1px solid GrayText; }
-    h3 { margin-top: 1.75rem; }
-    li + li { margin-top: .6rem; }
-    a { color: LinkText; text-underline-offset: .15em; overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
-<main>
+  <a class="skip" href="#content">Đến nội dung / Skip to content</a>
   <header>
-    <p>HU-Tester: Help You Test</p>
-    <h1>Chính sách quyền riêng tư<br><span lang="en">Privacy Policy</span></h1>
-    <nav aria-label="Ngôn ngữ / Language">
-      <a href="#tieng-viet" lang="vi">Tiếng Việt</a>
-      <a href="#english" lang="en">English</a>
-    </nav>
+    <div class="wrap">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">QS</span>
+        <div><span class="product">QS-Pipe Development</span><span class="publisher">AI STORE APP</span></div>
+      </div>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="subtitle" lang="en">Privacy Policy</p>
+      <time class="date" datetime="2026-11-28">Ngày hiệu lực: 28/11/2026 · <span lang="en">Effective: 28 November 2026</span></time>
+      <nav aria-label="Chọn ngôn ngữ / Choose language">
+        <a href="#tieng-viet" lang="vi">Tiếng Việt</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
   </header>
 
-  <section id="tieng-viet" lang="vi" aria-labelledby="vi-title">
-    <h2 id="vi-title">Tiếng Việt</h2>
-    <p>Cập nhật ngày <time datetime="2026-11-10">10 tháng 11 năm 2026</time>.</p>
-    <p>Chính sách này áp dụng cho ứng dụng Android <strong>HU-Tester: Help You Test</strong> (mã gói <code>com.quyetdx90.hutester</code>). HU-Tester giúp nhà phát triển tổ chức kiểm thử ứng dụng và nhận phản hồi từ người tham gia.</p>
+  <main id="content" class="wrap">
+    <div class="languages">
+      <article id="tieng-viet" lang="vi" aria-labelledby="title-vi">
+        <p class="language">Tiếng Việt</p>
+        <h2 id="title-vi">Chính sách quyền riêng tư</h2>
 
-    <h3>Dữ liệu chúng tôi xử lý</h3>
-    <ul>
-      <li><strong>Tài khoản và thiết bị.</strong> Khi bạn đăng nhập bằng Google, máy chủ xác thực mã đăng nhập và sử dụng mã định danh tài khoản, tên và đường dẫn ảnh đại diện do Google cung cấp. Mã đăng nhập có thể chứa địa chỉ email, nhưng HU-Tester không lưu email Google trong cơ sở dữ liệu ứng dụng. Chúng tôi sử dụng ngôn ngữ bạn chọn, mã cài đặt ngẫu nhiên và thông tin phiên để hiển thị hồ sơ, duy trì đăng nhập và kiểm tra thiết bị thực hiện lượt thử.</li>
-      <li><strong>Chiến dịch và phản hồi.</strong> Chúng tôi xử lý tên, mã gói, biểu tượng hoặc liên kết ứng dụng mà bạn cung cấp, thông tin chiến dịch, lượt tham gia, điểm đánh giá và nội dung phản hồi. Thông tin chiến dịch đang hoạt động có thể hiển thị cho người dùng HU-Tester. Phản hồi kiểm thử được cung cấp cho chủ chiến dịch và người quản trị có thẩm quyền để xem xét.</li>
-      <li><strong>Thông tin sử dụng trong lượt thử.</strong> Khi bạn cấp quyền <em>Truy cập sử dụng</em> trong cài đặt Android và xác minh một lượt thử, app lọc các sự kiện kể từ lúc tham gia. App gửi thời điểm ứng dụng đang được thử chuyển lên hoặc rời màn hình, cùng mốc bật màn hình, tắt màn hình hoặc tắt thiết bị nếu có. Máy chủ dùng chúng để kiểm tra phiên sử dụng liên tục và lưu kết quả xác minh cùng dấu kiểm tra trùng lặp. Sự kiện sử dụng của các ứng dụng khác bị loại trước khi gửi.</li>
-      <li><strong>Xu và giao dịch.</strong> Chúng tôi lưu số dư và lịch sử biến động Tester Coins. Nếu mua VIP qua Google Play, chúng tôi xử lý thông tin để xác minh và đối soát giao dịch, gồm mã đơn hàng, mã sản phẩm, mã giao dịch và số tiền hoặc loại tiền nếu được cung cấp. Hồ sơ giao dịch lưu giá trị băm của mã giao dịch. Google Play xử lý thanh toán và thông tin thẻ.</li>
-      <li><strong>Vận hành và hỗ trợ.</strong> Chúng tôi xử lý thông báo trong app, bộ đếm chống lạm dụng và nhật ký lỗi để vận hành dịch vụ, bảo vệ tài khoản và xử lý sự cố. Nếu bạn gửi email cho chúng tôi, chúng tôi dùng địa chỉ và nội dung thư để trả lời yêu cầu.</li>
-    </ul>
+        <h3>1. Dữ liệu được xử lý trên máy</h3>
+        <p>QS-Pipe Development xử lý kích thước phụ kiện, bản trải và thông tin vật liệu cục bộ trên máy tính. Dự án JSON và các tệp DXF, SVG, PDF, báo cáo được ghi vào vị trí người dùng chọn. Phần mềm lưu lựa chọn ngôn ngữ trong vùng dữ liệu riêng của ứng dụng.</p>
 
-    <h3>Ai nhận dữ liệu và cách chúng tôi bảo vệ dữ liệu</h3>
-    <p>Render lưu trữ máy chủ ứng dụng, Turso cung cấp cơ sở dữ liệu, còn Google cung cấp dịch vụ đăng nhập và xử lý giao dịch Play. Chủ chiến dịch nhận phản hồi về ứng dụng họ đăng kiểm thử. Chúng tôi không bán dữ liệu cá nhân hoặc dùng dữ liệu Truy cập sử dụng để quảng cáo.</p>
-    <p>Ứng dụng kết nối máy chủ qua HTTPS. Máy chủ kiểm tra phiên đăng nhập và quyền truy cập trước khi trả dữ liệu tài khoản. Mã phiên được lưu dưới dạng băm trên máy chủ.</p>
+        <h3>2. Giấy phép Microsoft Store</h3>
+        <p>QS-Pipe dùng Windows.Services.Store để hỏi Microsoft Store về giấy phép. Microsoft xử lý tài khoản, giao dịch mua, cấp phép và bộ nhớ giấy phép ngoại tuyến theo chính sách của Microsoft. Ứng dụng nhận trạng thái giấy phép, trạng thái dùng thử và thời hạn khi API cung cấp. Khi truy vấn lỗi, mã lỗi chỉ được hiển thị trên máy.</p>
 
-    <h3>Thời gian lưu dữ liệu</h3>
-    <p>Phiên đăng nhập có thời hạn 30 ngày và có thể bị thu hồi sớm. Tác vụ dọn dữ liệu xử lý bộ đếm giới hạn yêu cầu sau khoảng 1 ngày, thông báo trong app sau khoảng 90 ngày và dấu kiểm tra trùng lặp của lượt thử sau khoảng 180 ngày. Các mốc này tính từ khi tạo bản ghi và việc xóa diễn ra khi tác vụ dọn dữ liệu chạy.</p>
-    <p>Sau khi xóa tài khoản, một số bản ghi có thể còn được lưu, gồm lịch sử chiến dịch và lượt thử, kết quả xác minh, phản hồi đã gửi, sổ xu, giao dịch và dấu chống nhận thưởng lặp. Chúng được giữ để chủ chiến dịch xem lại phản hồi, đối soát giao dịch, xử lý tranh chấp và ngăn lạm dụng. Hệ thống hiện chưa có lịch xóa tự động cố định cho các nhóm bản ghi này. Bạn có thể liên hệ để yêu cầu xem xét dữ liệu còn lưu.</p>
+        <h3>3. Thu thập và chia sẻ dữ liệu</h3>
+        <p>QS-Pipe không có tài khoản riêng, quảng cáo, máy chủ ứng dụng, cơ sở dữ liệu trực tuyến hoặc chức năng gửi bản vẽ đến nhà phát triển. Mã nguồn ứng dụng không cài bộ phân tích hành vi hay dịch vụ ghi nhận lỗi từ xa. Windows và Microsoft Store có thể xử lý dữ liệu chẩn đoán theo cài đặt và chính sách của họ.</p>
 
-    <h3 id="xoa-tai-khoan">Xóa tài khoản và yêu cầu về dữ liệu</h3>
-    <p>Trong HU-Tester, mở <strong>Hồ sơ → Xoá tài khoản</strong> và xác nhận. Hệ thống thu hồi các phiên đăng nhập, xóa tên và ảnh đại diện khỏi hồ sơ, dừng chiến dịch đang chạy, hủy lượt thử chưa hoàn thành và xóa thông báo của tài khoản. Các bản ghi giữ lại được nêu trong phần thời gian lưu dữ liệu.</p>
-    <p>Nếu không thể vào app, bạn có thể yêu cầu xóa tài khoản qua email. Hãy ghi rõ tên ứng dụng HU-Tester và gửi từ email Google bạn dùng để đăng nhập nếu còn truy cập được. Chúng tôi có thể cần xác minh quyền sở hữu tài khoản trước khi xử lý. Hãy giữ mật khẩu, mã đăng nhập và thông tin thanh toán riêng tư. <a href="mailto:quyet51m1@gmail.com?subject=HU-Tester%20-%20Yeu%20cau%20xoa%20tai%20khoan">Gửi yêu cầu xóa tài khoản</a>.</p>
-    <p>Bạn có thể thu hồi quyền Truy cập sử dụng trong cài đặt Android. Sau khi thu hồi, app không thể dùng quyền đó để xác minh lượt thử mới. Để yêu cầu truy cập, sửa, xuất hoặc xóa dữ liệu, hãy liên hệ <a href="mailto:quyet51m1@gmail.com">quyet51m1@gmail.com</a>.</p>
+        <h3>4. Dịch vụ của bên thứ ba</h3>
+        <p>Mở Microsoft Store từ ứng dụng sẽ chuyển sang dịch vụ của Microsoft. Nếu người dùng lưu tệp vào thư mục đồng bộ, việc đồng bộ do dịch vụ mà người dùng chọn thực hiện.</p>
+        <p>Tham khảo <a href="https://privacy.microsoft.com/privacystatement">Tuyên bố về quyền riêng tư của Microsoft</a> để biết chính sách của Microsoft.</p>
 
-    <h3>Liên hệ và cập nhật</h3>
-    <p>Liên hệ nhà phát triển HU-Tester về quyền riêng tư qua <a href="mailto:quyet51m1@gmail.com">quyet51m1@gmail.com</a>. Khi chính sách thay đổi, chúng tôi sẽ cập nhật nội dung và ngày ở đầu trang này.</p>
-  </section>
+        <h3>5. Quản lý và xóa dữ liệu</h3>
+        <p>Người dùng có thể xem, sao chép và xóa các tệp dự án, bản xuất của mình. Cập nhật MSIX cùng định danh giữ lại thiết lập trong LocalState. Gỡ cài đặt có thể xóa thiết lập riêng của gói. Tệp đã xuất ra thư mục bên ngoài gói do người dùng quản lý.</p>
 
-  <section id="english" lang="en" aria-labelledby="en-title">
-    <h2 id="en-title">English</h2>
-    <p>Last updated <time datetime="2026-11-10">November 10, 2026</time>.</p>
-    <p>This policy applies to the Android app <strong>HU-Tester: Help You Test</strong> (package <code>com.quyetdx90.hutester</code>). HU-Tester helps developers organize app tests and receive feedback from participants.</p>
+        <h3>6. Liên hệ</h3>
+        <p>Yêu cầu hỗ trợ hoặc câu hỏi về quyền riêng tư được gửi qua kênh hỗ trợ của AI STORE APP trên <a href="https://apps.microsoft.com/detail/9NSRXKNGGNC9">trang Microsoft Store của QS-Pipe Development</a>, Store ID: 9NSRXKNGGNC9.</p>
+      </article>
 
-    <h3>Data we process</h3>
-    <ul>
-      <li><strong>Account and device.</strong> When you sign in with Google, our server verifies the sign-in token and uses the account identifier, name, and profile photo link provided by Google. The sign-in token may contain an email address, but HU-Tester does not store your Google email address in the app database. We use your language preference, a randomly generated installation ID, and session information to display your profile, keep you signed in, and check which device performs a test.</li>
-      <li><strong>Campaigns and feedback.</strong> We process the app name, package name, icon or link you supply, campaign details, participation records, ratings, and written feedback. Active campaign information may be visible to HU-Tester users. Test feedback is available to the campaign owner and authorized moderators for review.</li>
-      <li><strong>Usage information during a test.</strong> When you grant <em>Usage Access</em> in Android settings and verify a test, the app filters events from the time you joined. It sends timestamps for the tested app entering or leaving the foreground, along with screen-on, screen-off, or device-shutdown events if present. Our server uses these events to check for continuous use and stores the verification result and a record used to prevent duplicate submissions. Usage events for other apps are filtered out before transmission.</li>
-      <li><strong>Coins and purchases.</strong> We store your Tester Coins balance and transaction history. If you purchase VIP through Google Play, we process information to verify and reconcile the purchase, including the order ID, product ID, purchase token, and amount or currency if available. The purchase record stores a hash of the purchase token. Google Play handles payments and card details.</li>
-      <li><strong>Operations and support.</strong> We process in-app notifications, abuse-prevention counters, and error logs to operate the service, protect accounts, and troubleshoot. If you email us, we use your address and message to respond to your request.</li>
-    </ul>
+      <article id="english" lang="en" aria-labelledby="title-en">
+        <p class="language">English</p>
+        <h2 id="title-en">Privacy Policy</h2>
 
-    <h3>Who receives data and how we protect it</h3>
-    <p>Render hosts the application server, Turso provides the database, and Google provides sign-in and processes Play transactions. Campaign owners receive feedback about the apps they submit for testing. We do not sell personal data or use Usage Access data for advertising.</p>
-    <p>The app connects to our server over HTTPS. The server checks session credentials and permissions before returning account data. Session tokens are stored as hashes on the server.</p>
+        <h3>1. Data processed on your device</h3>
+        <p>QS-Pipe Development processes fitting dimensions, flat patterns and material data locally on your computer. JSON projects, DXF, SVG, PDF and reports are written to locations you choose. Your language preference is saved in application data.</p>
 
-    <h3>How long we keep data</h3>
-    <p>Sign-in sessions expire after 30 days and can be revoked sooner. A cleanup job processes rate-limit counters after about 1 day, in-app notifications after about 90 days, and duplicate-submission markers after about 180 days. These periods start when the record is created, and deletion takes place when the cleanup job runs.</p>
-    <p>Some records may remain after account deletion, including campaign and participation history, verification results, submitted feedback, the coin ledger, purchase records, and records used to prevent duplicate rewards. We keep them so campaign owners can refer to feedback and so we can reconcile transactions, handle disputes, and prevent abuse. These categories currently have no fixed automatic deletion schedule. You can contact us to request a review of any remaining data.</p>
+        <h3>2. Microsoft Store licensing</h3>
+        <p>QS-Pipe uses Windows.Services.Store to query the Microsoft Store license. Microsoft handles accounts, payments, licensing and cached offline licenses under Microsoft's policies. The app receives license activity, trial status and expiration information when provided by the API. Query error codes are displayed locally.</p>
 
-    <h3 id="delete-account">Account deletion and data requests</h3>
-    <p>In HU-Tester, open <strong>Profile → Delete account</strong> and confirm. The system revokes your sessions, clears your name and profile photo from your profile, ends active campaigns, cancels unfinished tests, and removes your account notifications. The retention section explains which records may remain.</p>
-    <p>If you cannot access the app, you can request account deletion by email. Name the app HU-Tester and, if you still have access, send your request from the Google email address you use to sign in. We may need to verify account ownership before processing the request. Keep passwords, sign-in codes, and payment details private. <a href="mailto:quyet51m1@gmail.com?subject=HU-Tester%20-%20Account%20deletion%20request">Request account deletion</a>.</p>
-    <p>You can revoke Usage Access in Android settings. Once revoked, the app cannot use that permission to verify new tests. To request access to, correction of, an export of, or deletion of your data, contact <a href="mailto:quyet51m1@gmail.com">quyet51m1@gmail.com</a>.</p>
+        <h3>3. Data collection and sharing</h3>
+        <p>QS-Pipe has no separate user account, advertisements, application server, online database or feature that sends drawings to the developer. The application code includes no behavioral analytics or remote crash reporting. Windows and Microsoft Store may process diagnostic information under their settings and policies.</p>
 
-    <h3>Contact and updates</h3>
-    <p>Contact the HU-Tester developer about privacy at <a href="mailto:quyet51m1@gmail.com">quyet51m1@gmail.com</a>. When this policy changes, we will update the text and the date at the top of this page.</p>
-  </section>
-</main>
+        <h3>4. Third-party services</h3>
+        <p>Opening Microsoft Store from the app transfers you to Microsoft's service. If you save files in a synchronized folder, the synchronization is performed by the service you selected.</p>
+        <p>See <a href="https://privacy.microsoft.com/privacystatement">Microsoft's Privacy Statement</a> for Microsoft's policies.</p>
+
+        <h3>5. Managing and deleting your data</h3>
+        <p>You control your exported files and projects and can copy or delete them. MSIX updates with the same identity preserve LocalState preferences. Uninstalling the package may remove its private settings. Exported files outside the package remain under your control.</p>
+
+        <h3>6. Contact</h3>
+        <p>For support and privacy questions, use the AI STORE APP support channel on the <a href="https://apps.microsoft.com/detail/9NSRXKNGGNC9">Microsoft Store listing for QS-Pipe Development</a>, Store ID: 9NSRXKNGGNC9.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>QS-Pipe Development · AI STORE APP</span>
+      <span>Tiếng Việt &amp; English · 28/11/2026</span>
+    </div>
+  </footer>
 </body>
 </html>
